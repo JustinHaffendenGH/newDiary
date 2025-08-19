@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="diary">
+        <h2>Your Diary</h2>
+        <form id="entryForm">
+            <input type="text" id="entryTitle" placeholder="Title" required>
+            <textarea id="entryContent" placeholder="Write your entry..." required></textarea>
+            <button type="submit">Add Entry</button>
+        </form>
+        <ul id="entries"></ul>
+        <button id="logoutBtn">Logout</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
