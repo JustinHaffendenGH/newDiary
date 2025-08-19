@@ -11,21 +11,7 @@ const logoutBtn = document.getElementById('logoutBtn');
 
 
 
-const showRegPassword = document.getElementById('showRegPassword');
-if (showRegPassword) {
-    showRegPassword.addEventListener('change', function() {
-        const pwd = document.getElementById('regPassword');
-        pwd.type = this.checked ? 'text' : 'password';
-    });
-}
-
-const showLoginPassword = document.getElementById('showLoginPassword');
-if (showLoginPassword) {
-    showLoginPassword.addEventListener('change', function() {
-        const pwd = document.getElementById('loginPassword');
-        pwd.type = this.checked ? 'text' : 'password';
-    });
-}
+// Removed show password logic
 
 if (registerForm) {
     registerForm.onsubmit = async (e) => {

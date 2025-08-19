@@ -2,12 +2,7 @@ const API = 'http://localhost:5000/api';
 let token = '';
 
 const loginForm = document.getElementById('loginForm');
-const showLoginPassword = document.getElementById('showLoginPassword');
-
-showLoginPassword.addEventListener('change', function() {
-    const pwd = document.getElementById('loginPassword');
-    pwd.type = this.checked ? 'text' : 'password';
-});
+// Removed show password logic
 
 loginForm.onsubmit = async (e) => {
     e.preventDefault();

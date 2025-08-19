@@ -1,12 +1,7 @@
 const API = 'http://localhost:5000/api';
 
 const registerForm = document.getElementById('registerForm');
-const showRegPassword = document.getElementById('showRegPassword');
-
-showRegPassword.addEventListener('change', function() {
-    const pwd = document.getElementById('regPassword');
-    pwd.type = this.checked ? 'text' : 'password';
-});
+// Removed show password logic
 
 registerForm.onsubmit = async (e) => {
     e.preventDefault();
